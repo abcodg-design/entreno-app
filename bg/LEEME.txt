@@ -1,0 +1,7 @@
+Pon aquí tus fotos (JPG, vertical ~1170x2532, B/N, < 300 KB cada una) con estos nombres:
+hero.jpg      pantalla de inicio y ejercicios en general
+rest.jpg      descansando
+pullup.jpg    dominadas
+dumbbell.jpg  mancuernas
+finish.jpg    fin de sesión
+Si falta alguna, esa pantalla simplemente no muestra fondo.
